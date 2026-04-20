@@ -1,0 +1,15 @@
+crop_name=input("enter the crop name:")
+acc =float(input("enter the crop numbar of %:"))
+def crop_dis(acc):
+    if acc >90:
+        severity = "Very high"
+    elif 90 < acc and acc >= 75:
+        severity ="High"
+    elif 75 < acc and acc > 50:
+        severity ="Medium"
+    elif 50 > acc and acc >= 25:
+        severity ="low"
+    else:
+        severity ="perfect" 
+        return severity 
+print("crop accuracy:",crop_dis(acc))
